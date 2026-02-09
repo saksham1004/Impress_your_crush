@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine? 💕</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Page 1: Question Screen -->
+    <div id="question-screen" class="screen active">
+        <div class="hearts-background"></div>
+        <div class="content">
+            <h1 class="kawaii-title">💖 Will You Be My Valentine? 💖</h1>
+            <div class="cute-message">
+                <p class="sparkle">✨ Please say yes, my love! ✨</p>
+            </div>
+
+            <div class="gif-container">
+                <img src="cute-animated-owl-confused-question-mark-5tzmpx0hquk3ytc7.gif" alt="Cute owl" class="cute-gif"
+                    id="initial-gif">
+            </div>
+
+            <div class="button-container">
+                <button id="yes-btn" class="btn yes-btn">Yes! 💕</button>
+                <button id="no-btn" class="btn no-btn">No 😢</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page 2: Celebration Screen -->
+    <div id="celebration-screen" class="screen">
+        <div class="hearts-animation"></div>
+        <div class="content celebration-content">
+            <h1 class="celebration-title">🎉 Yay! You Said Yes! 🎉</h1>
+            <p class="celebration-message">I'm the happiest person alive! 💕✨</p>
+
+            <div class="gif-container">
+                <video src="hugging_gif.mp4" alt="Celebration" class="celebration-gif" id="celebration-gif" loop muted
+                    playsinline></video>
+            </div>
+
+            <button id="surprise-btn" class="btn surprise-btn">🎁 Surprise For You 🎁</button>
+        </div>
+    </div>
+
+    <!-- Page 3: Gift Selection Screen -->
+    <div id="gift-selection-screen" class="screen">
+        <div class="hearts-background"></div>
+        <div class="content">
+            <h1 class="kawaii-title">🎁 Choose Your Gift! 🎁</h1>
+            <div class="cute-message">
+                <p class="sparkle">✨ Pick one to unwrap! ✨</p>
+            </div>
+
+            <div class="gif-container">
+                <img src="cute-animated-owl-confused-question-mark-5tzmpx0hquk3ytc7.gif" alt="Owl thinking"
+                    class="cute-gif">
+            </div>
+
+            <div class="gift-buttons">
+                <button id="gift1-btn" class="btn gift-btn">🎁 Gift 1</button>
+                <button id="gift2-btn" class="btn gift-btn">🎁 Gift 2</button>
+                <button id="gift3-btn" class="btn gift-btn">🎁 Gift 3</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gift 1: Quiz Questions -->
+    <div id="quiz-question1-screen" class="screen">
+        <div class="content">
+            <h2 class="quiz-title">Question 1 of 3</h2>
+            <p class="quiz-question">What makes you smile the most?</p>
+
+            <div class="gif-container">
+                <video src="cute_gif.mp4" alt="Quiz 1" class="quiz-gif" loop muted playsinline></video>
+            </div>
+
+            <div class="quiz-options">
+                <button class="btn quiz-option">Your Laugh 😊</button>
+                <button class="btn quiz-option">Your Kindness 💕</button>
+                <button class="btn quiz-option">Everything! ✨</button>
+            </div>
+            <button id="quiz1-next" class="btn continue-btn" style="display:none; margin-top: 20px;">Next →</button>
+        </div>
+    </div>
+
+    <div id="quiz-question2-screen" class="screen">
+        <div class="content">
+            <h2 class="quiz-title">Question 2 of 3</h2>
+            <p class="quiz-question">What's our best memory together?</p>
+
+            <div class="gif-container">
+                <video src="hugging_gif.mp4" alt="Quiz 2" class="quiz-gif" loop muted playsinline></video>
+            </div>
+
+            <div class="quiz-options">
+                <button class="btn quiz-option">Every Moment 💖</button>
+                <button class="btn quiz-option">Our First Date 🌹</button>
+                <button class="btn quiz-option">All of Them! 🥰</button>
+            </div>
+            <button id="quiz2-next" class="btn continue-btn" style="display:none; margin-top: 20px;">Next →</button>
+        </div>
+    </div>
+
+    <div id="quiz-question3-screen" class="screen">
+        <div class="content">
+            <button class="btn back-btn" id="quiz3-back">← Back to Gifts</button>
+            <h2 class="quiz-title">Question 3 of 3</h2>
+            <p class="quiz-question">How much do I love you?</p>
+
+            <div class="gif-container">
+                <video src="rose_gif.mp4" alt="Quiz 3" class="quiz-gif" loop muted playsinline></video>
+            </div>
+
+            <div class="quiz-options">
+                <button class="btn quiz-option">To the Moon 🌙</button>
+                <button class="btn quiz-option">To Infinity ♾️</button>
+                <button class="btn quiz-option">Beyond Words! 💜</button>
+            </div>
+            <button id="quiz3-continue" class="btn continue-btn" style="display:none; margin-top: 20px;">Continue
+                💜</button>
+        </div>
+    </div>
+
+    <!-- Gift 2: Letter Pages -->
+    <div id="letter-page1-screen" class="screen">
+        <div class="letter-container">
+            <div class="letter">
+                <div class="letter-header">
+                    <h2>💌 To My Dearest Valentine 💌</h2>
+                </div>
+                <div class="letter-body">
+                    <p class="letter-text">
+                        Thank you for saying yes! You make every day brighter and my heart fuller.
+                        I love you so much, my kuchu puchu! 💕
+                    </p>
+                    <p class="letter-text">
+                        You're my everything, and I can't wait to celebrate this special day with you!
+                    </p>
+                    <p class="letter-text">
+                        Every moment with you is a treasure, and I'm so grateful to have you in my life.
+                        You bring so much joy and happiness to my world! 🌟
+                    </p>
+
+                    <div style="text-align: center; margin-top: 50px;">
+                        <button id="turn-page-btn" class="btn surprise-btn">📖 Turn The Page 📖</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="letter-page2-screen" class="screen">
+        <div class="letter-container">
+            <button class="btn back-btn" id="letter-back">← Back to Gifts</button>
+            <div class="letter">
+                <div class="letter-header">
+                    <h2>💌 My Sweet Valentine 💌</h2>
+                </div>
+                <div class="letter-body">
+                    <p class="letter-text">
+                        Here's to us and all the beautiful memories we'll create together!
+                        You mean the world to me, and I can't imagine my life without you.
+                    </p>
+
+                    <div class="gif-container letter-gif-container">
+                        <video src="rose_gif.mp4" alt="Love" class="letter-gif" id="letter-gif" autoplay loop muted
+                            playsinline></video>
+                    </div>
+
+                    <p class="letter-signature">
+                        Forever yours,<br>
+                        Your Valentine 💖
+                    </p>
+
+                    <div style="text-align: center; margin-top: 30px;">
+                        <button id="letter-continue" class="btn surprise-btn">Continue 💜</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gift 3: Custom GIF -->
+    <div id="gift3-screen" class="screen">
+        <div class="content">
+            <button class="btn back-btn" id="gift3-back">← Back to Gifts</button>
+            <h1 class="kawaii-title">💝 Special Gift For You! 💝</h1>
+            <div class="cute-message">
+                <p class="sparkle">✨ This is just for you! ✨</p>
+            </div>
+
+            <div class="gif-container">
+                <video src="cute_gif.mp4" alt="Special gift" class="cute-gif" id="gift3-gif" autoplay loop muted
+                    playsinline></video>
+                <p class="gif-instruction" style="margin-top: 20px;">
+                    💝 Add your custom GIF as "gift3.mp4" or update the src above 💝
+                </p>
+            </div>
+
+            <button id="gift3-continue" class="btn surprise-btn" style="margin-top: 30px;">Continue 💜</button>
+        </div>
+    </div>
+
+    <!-- Final: Thank You Screen -->
+    <div id="thankyou-screen" class="screen">
+        <div class="hearts-background"></div>
+        <div class="content">
+            <h1 class="kawaii-title">💜 Thank You, My Kuchu Puchu! 💜</h1>
+            <div class="cute-message">
+                <p class="sparkle">✨ You've made me the happiest! ✨</p>
+            </div>
+
+            <div class="gif-container">
+                <video src="cute_gif.mp4" alt="Thank you" class="cute-gif" id="thankyou-gif" autoplay loop muted
+                    playsinline></video>
+            </div>
+
+            <div style="margin-top: 30px;">
+                <p style="font-size: 1.4rem; color: white; font-weight: 600; text-shadow: 0 2px 10px rgba(0,0,0,0.3);">
+                    Happy Valentine's Day! 🌹💕
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,6 @@
+<!-- Simple placeholder image - you can replace this with an actual image -->
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#ffe0f0"/>
+  <text x="200" y="200" font-family="Arial, sans-serif" font-size="60" text-anchor="middle" fill="#ff69b4">💕</text>
+  <text x="200" y="250" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#ff1493">Add your cute GIF here!</text>
+</svg>
